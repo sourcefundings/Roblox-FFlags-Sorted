@@ -10224,7 +10224,7 @@
     "FFlagCLI216426PredictUnstitchedInstances": "True",
     "FFlagCLI221294": "True",
     "FFlagCLI221489Fix": "True",
-    "FFlagCLI227568ReplicateStitchedAttributes": "True",
+    "FFlagCLI227568ReplicateStitchedAttributes": "False",
     "FFlagCLI228902": "True",
     "FFlagCLI235488TelemetryCleanup": "True",
     "FFlagCLI235974": "True",
