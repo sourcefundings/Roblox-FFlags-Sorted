@@ -6403,6 +6403,7 @@
     "DFIntSchemaNetworkStreamSize": "204800",
     "DFIntScopeCheckFailedEventThrottleHundredthPercent": "10000",
     "DFIntScopeCheckSuccessEventThrottleHundredthPercent": "1000",
+    "DFIntScopedUserRouteGetFriendsAsyncHundredthPercent": "10000",
     "DFIntScreenGuiSafeAreaPropertiesAnalyticsEventIngest_ReportHundredthsPercent": "5000",
     "DFIntScreenGuiTopbarSafeInsetsAnalyticsEventIngest_ReportHundredthsPercent": "10000",
     "DFIntScreenshotCaptureRequestedEventThrottleHundrethsPercent": "10000",
