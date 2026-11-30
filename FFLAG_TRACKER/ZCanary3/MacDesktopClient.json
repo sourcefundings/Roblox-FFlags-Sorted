@@ -1036,7 +1036,6 @@
     "DFFlagDebugSimEnableNewAlignTypeInitialization": "True",
     "DFFlagDebugSimParentPrimReplicationRoot": "False",
     "DFFlagDebugSimPrimalLumpAccordingToDocumentation": "True",
-    "DFFlagDebugSimUseManualTimestepMultiplier": "true",
     "DFFlagDebugSlimLoaderDisableAsyncLoading": "False",
     "DFFlagDebugStudioReportSerializationTime_PlaceFilter": "True;9551928577",
     "DFFlagDebugStylingWarnDeprecatedPressedSelector": "True",
