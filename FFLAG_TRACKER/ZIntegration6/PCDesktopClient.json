@@ -11062,6 +11062,7 @@
     "FFlagDebugAPPEXP4747B": "True",
     "FFlagDebugAQSUseShadowSummary": "False",
     "FFlagDebugAllowHRDUploadOnBundleBackend": "False",
+    "FFlagDebugAlwaysDisplayRenderStats": "true",
     "FFlagDebugAmrFetchLeafAssets": "True",
     "FFlagDebugAnimatorOnSteppedProfiling": "False",
     "FFlagDebugAspectRatioNaN": "False",
