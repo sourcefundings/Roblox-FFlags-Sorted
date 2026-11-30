@@ -8600,7 +8600,6 @@
     "FFlagAdsInstallOnlyDebugVariant": "True",
     "FFlagAdsInteractivityControlsFixStyleLink": "True",
     "FFlagAdsLifecycleManagerOwnsOnDemandAdsProvider": "True",
-    "FFlagAdsSkipRaycastOnFailedVisibilityCheck": "true",
     "FFlagAdsVideoUseAcrPriorityList": "True",
     "FFlagAdvSkyShouldUseHighRes": "True",
     "FFlagAdvancedCommandBar6": "True",
