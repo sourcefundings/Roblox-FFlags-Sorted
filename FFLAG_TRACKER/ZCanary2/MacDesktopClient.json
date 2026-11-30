@@ -12591,7 +12591,6 @@
     "FFlagEnableGDKStorePurchase": "True",
     "FFlagEnableGUACControlTOSPPLinks": "True",
     "FFlagEnableGameActivity12": "True",
-    "FFlagEnableGameActivity13": "True",
     "FFlagEnableGameActivityEngineParityFixes": "True",
     "FFlagEnableGameActivityParityFixes": "True",
     "FFlagEnableGameDetailsDeepLinkFullView": "True",
