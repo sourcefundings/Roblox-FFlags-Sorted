@@ -6459,6 +6459,7 @@
     "DFIntScriptErrorThrottleHundredthsPercent": "10000",
     "DFIntScriptModificationTrackingEventThrottleHundredthsPercent": "10000",
     "DFIntScriptVersionHistoryEventThrottleHundredthPercent": "10000",
+    "DFIntSecondsBetweenDynamicVariableReloading": "15",
     "DFIntSecretsStoreFetchTimeoutMs": "4000",
     "DFIntSendAvatarLoadTimeStats_HundredthsPercentage": "0",
     "DFIntSendAvatarLoadTimeStats_HundredthsPercentage_PlaceFilter": "500;189707",
