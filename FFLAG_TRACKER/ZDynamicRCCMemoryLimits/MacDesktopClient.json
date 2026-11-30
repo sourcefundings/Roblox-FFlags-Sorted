@@ -22480,6 +22480,7 @@
     "FFlagTweenInfoNetworkSchema": "True",
     "FFlagTypeBandwidthMetrics": "False",
     "FFlagTypeBandwidthMetrics1": "True",
+    "FFlagTypesetterNullCheckEllipsisProvider_Staged": "True;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-11-30T17:04:56",
     "FFlagTypesetterRoundRetinaLinePositions": "True",
     "FFlagUAppBlockPageDisableLogOutFromGUAC": "True",
     "FFlagUAppBlockPageResponsiveLayout": "True",
