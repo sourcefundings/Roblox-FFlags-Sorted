@@ -13326,7 +13326,7 @@
     "FFlagExpChatClearMessagesOnLeave": "True",
     "FFlagExpChatClearStaleSelectionOnClose": "True",
     "FFlagExpChatClientRenderedEventFix": "True",
-    "FFlagExpChatComposerReportFocusAfterPick": "false",
+    "FFlagExpChatComposerReportFocusAfterPick": "True",
     "FFlagExpChatConditionallyMountAppLayout2": "True",
     "FFlagExpChatConnectInitCommands": "True",
     "FFlagExpChatContextMenuFocusFix3": "True",
