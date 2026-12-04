@@ -25871,7 +25871,7 @@
     "FIntVelocityAwareStreamingStatsThrottleHP": "1",
     "FIntVertexSmoothingGroupTolerance": "1000",
     "FIntVideoCaptureExposureThrottleHundrethsPercent": "10000",
-    "FIntVideoCaptureMaxLongSide": "9999999",
+    "FIntVideoCaptureMaxLongSide": "3840",
     "FIntVideoCaptureMaxLongSideLowMem": "1280",
     "FIntVideoCaptureMaxLongSideThumbnail": "1280",
     "FIntVideoCaptureMaxLongSide_Staged": "3840;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;true;1204946788;2026-12-04T18:22:45",
