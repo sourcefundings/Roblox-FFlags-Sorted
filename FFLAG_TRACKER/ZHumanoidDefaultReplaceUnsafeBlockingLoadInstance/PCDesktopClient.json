@@ -17384,6 +17384,7 @@
     "FFlagLuaAppUserSearchGridReactiveContainer": "True",
     "FFlagLuaAppUserSeenCollectionUnifiedFields": "True",
     "FFlagLuaAppUsingSecurityQuestionsForLuaLogin2": "True",
+    "FFlagLuaAppVideoAutoplayFeedElection2_IXP": "1;PlayerApp.SearchResultsPage.UX;Discovery.TopSearchResultsPage.VideoPreview;451261860;flagbank",
     "FFlagLuaAppVideoAutoplayOneByTwoConcurrentPlayback_IXP": "1;Ads.UI2;Ads.FeatureVideo.MobileOneByTwoTileConcurrentPlayback_USOnly;899339103;flagbank",
     "FFlagLuaAppVideoAutoplayOneByTwoTileCandidatePercentageUpdate": "True",
     "FFlagLuaAppVideoAutoplayOneByTwoTileDoubleAnchor": "False",
