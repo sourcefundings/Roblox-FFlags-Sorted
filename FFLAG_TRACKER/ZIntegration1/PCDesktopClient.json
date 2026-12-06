@@ -15862,7 +15862,7 @@
     "FFlagIASFixStudioKeyCodeDisplay": "True",
     "FFlagIASFuzzySinking": "True",
     "FFlagIASInputActionDisplayAPI": "True",
-    "FFlagIASKeepEndedTouchForFrame": "True",
+    "FFlagIASKeepEndedTouchForFrame": "False",
     "FFlagIASListChangedEvents": "True",
     "FFlagIASLuaSchema": "True",
     "FFlagIASModifierKeys": "True",
