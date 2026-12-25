@@ -1,6 +1,8 @@
 # Roblox FFlags Sorted
 **A repository that sorts and categorizes all Roblox FastFlags by their active channels.**
 
+GitHub limits the amount of files that are being displayed. You are better off viewing raw data using the API. 
+
 **How It Works:**
 - This project uses public endpoints to pull channel lists and map out their FFlags:
  - [Valra's Channel API](https://apis.rovalra.com/v1/channels): Fetches the active Roblox channels.
